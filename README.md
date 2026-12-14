@@ -10,7 +10,7 @@
 ![NumPy](https://img.shields.io/badge/NumPy-Scientific_Computing-013243?logo=numpy&logoColor=white)
 ![Status](https://img.shields.io/badge/Status-Active_Development-blue)
 
-*An end-to-end machine learning project for analyzing customer purchasing patterns and predicting purchase decisions using demographic, transactional, and behavioral data.*
+*An end-to-end machine learning project for analyzing customer purchasing patterns and predicting purchase decisions using demographic, transactional and behavioral data.*
 
 </div>
 
