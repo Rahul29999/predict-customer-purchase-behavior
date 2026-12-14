@@ -290,13 +290,6 @@ This project is licensed under the MIT License. See [LICENSE](LICENSE) for detai
 
 **Rahul Kumar Sharma**
 
-Bachelor of Technology – Mining Engineering  
-IIT (ISM) Dhanbad
-
-- GitHub: [Rahul29999](https://github.com/Rahul29999)
-- LinkedIn: [Rahul Kumar Sharma](https://linkedin.com/in/rahul-kumar-sharma-aa0b57233)
-- Email: [20je0749@iitism.ac.in](mailto:20je0749@iitism.ac.in)
-
 ---
 
 <div align="center">
